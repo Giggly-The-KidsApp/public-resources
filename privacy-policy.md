@@ -1,6 +1,6 @@
 # Privacy Policy for Giggly
 
-**Last Updated:** December 17, 2024
+**Last Updated:** December 17, 2025
 
 "Giggly" ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we handle information in connection with our mobile application ("App").
 
